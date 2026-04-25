@@ -1,0 +1,14 @@
+[
+  {
+    "customer_name": "CUST01",
+    "username": "admin@example.admin",
+    "password": "YourPasswordHere",
+    "base_url": "https://otds.cust01-test.example-cloud.com"
+  },
+  {
+    "customer_name": "CUST02",
+    "username": "admin@example.admin",
+    "password": "YourPasswordHere",
+    "base_url": "https://otds.cust02-test.example-cloud.com/otds-admin"
+  }
+]

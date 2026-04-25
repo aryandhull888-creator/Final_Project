@@ -1,0 +1,99 @@
+{
+    "OS Information": {
+        "System": "Windows",
+        "Node Name": "OTX-FH8RJ64",
+        "Release": "11",
+        "Version": "10.0.26100",
+        "Machine": "AMD64",
+        "Processor": "Intel64 Family 6 Model 170 Stepping 4, GenuineIntel"
+    },
+    "Disk Information": {
+        "C:\\": {
+            "Mountpoint": "C:\\",
+            "File System": "NTFS",
+            "Total (GB)": 951.14,
+            "Used (GB)": 128.02,
+            "Free (GB)": 823.12,
+            "Usage (%)": 13.5
+        }
+    },
+    "Memory Information": {
+        "Total (GB)": 63.46,
+        "Available (GB)": 44.59,
+        "Used (GB)": 18.87,
+        "Usage (%)": 29.7
+    },
+    "CPU Information": {
+        "Physical Cores": 16,
+        "Total Cores": 22,
+        "Max Frequency (MHz)": 1400.0,
+        "Current Frequency (MHz)": 1400.0,
+        "CPU Usage (%)": 0.7
+    },
+    "Network Information": {
+        "Ethernet 2": {
+            "Addresses": [
+                "10.193.96.163",
+                "fe80::5190:fe0d:5da2:c190",
+                "fe80::52f9:d609:2536:6181"
+            ],
+            "Is Up": true,
+            "Speed (Mbps)": 431
+        },
+        "Ethernet": {
+            "Addresses": [
+                "169.254.145.187",
+                "fe80::be4a:7fce:3fa2:c3de"
+            ],
+            "Is Up": false,
+            "Speed (Mbps)": 0
+        },
+        "Local Area Connection* 1": {
+            "Addresses": [
+                "169.254.27.51",
+                "fe80::f9e0:f235:6d55:606d"
+            ],
+            "Is Up": false,
+            "Speed (Mbps)": 0
+        },
+        "Local Area Connection* 2": {
+            "Addresses": [
+                "169.254.231.96",
+                "fe80::aaf8:6603:4775:be78"
+            ],
+            "Is Up": false,
+            "Speed (Mbps)": 0
+        },
+        "Wi-Fi": {
+            "Addresses": [
+                "192.168.1.151",
+                "2402:e280:216f:f9:4742:459d:824c:d19b",
+                "2402:e280:216f:f9:6d14:3553:c616:5e62",
+                "fe80::1895:e4a0:afc7:7fd5"
+            ],
+            "Is Up": true,
+            "Speed (Mbps)": 520
+        },
+        "Bluetooth Network Connection": {
+            "Addresses": [
+                "169.254.178.108",
+                "fe80::7faf:4421:1373:a4dc"
+            ],
+            "Is Up": false,
+            "Speed (Mbps)": 3
+        },
+        "Loopback Pseudo-Interface 1": {
+            "Addresses": [
+                "127.0.0.1",
+                "::1"
+            ],
+            "Is Up": true,
+            "Speed (Mbps)": 1073
+        }
+    },
+    "Installed Software": [
+        {
+            "Info": "Software listing not supported on this OS"
+        }
+    ]
+}
